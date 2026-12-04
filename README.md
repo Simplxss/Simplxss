@@ -17,7 +17,7 @@
 ![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
 
 ### GitHub stats:
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=simplxss)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=simplxss)
 
 # GPG Key
 
